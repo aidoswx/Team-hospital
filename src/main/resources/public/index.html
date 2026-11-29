@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="kk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Damumed оқу жобасы: емханаға жазылу, басымдықты электрондық кезек және медициналық карта."
+    />
+    <meta name="theme-color" content="#127568" />
+    <title>Damumed — денсаулыққа бір қадам жақын</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+    <script defer src="project.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Мазмұнға өту</a>
+    <div id="app"><div class="loading">Damumed жүктелуде…</div></div>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <dialog id="modal" aria-labelledby="modal-title">
+      <button
+        class="dialog-close icon-button"
+        data-action="close-modal"
+        aria-label="Терезені жабу"
+      >
+        ✕
+      </button>
+      <div id="modal-body"></div>
+    </dialog>
+    <noscript>Бұл сайтты пайдалану үшін JavaScript қосыңыз.</noscript>
+  </body>
+</html>
